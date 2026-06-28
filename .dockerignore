@@ -1,0 +1,11 @@
+.git
+.gitignore
+myenv
+__pycache__
+.ipynb_checkpoints
+*.pyc
+tests
+.env
+predictions.db
+README.md
+fastapi_ml_model.ipynb
